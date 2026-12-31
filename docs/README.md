@@ -6,6 +6,7 @@ Read top-down. Each folder is a layer: why, then what was said, then what it doe
 docs/
   vision/           why this exists, the objects, the ritual
   conversations/    the design record (Grok session + Gemini session)
+  discussion/       the full retained chat, the Gemini paste, build logs
   product/          what a person actually does in the app
   technical/        architecture, parser, safety, roadmap
   builders/         how to work on it, file map, MiniMax handoff
