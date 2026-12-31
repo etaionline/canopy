@@ -1,0 +1,16 @@
+import { chromium } from "playwright";
+const browser = await chromium.launch({ args: ["--no-sandbox"] });
+const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
+page.on("console", (m) => console.log("CONSOLE", m.type(), m.text()));
+page.on("pageerror", (e) => console.log("PAGEERROR", e.message));
+await page.goto("http://127.0.0.1:8080/", { waitUntil: "networkidle" });
+await page.waitForTimeout(800);
+await page.screenshot({ path: "/tmp/canopy-ingest.png" });
+console.log("title", await page.title());
+console.log("h1", await page.locator("h1").innerText().catch(() => "none"));
+await page.getByRole("button", { name: /Home folder/i }).click();
+await page.waitForTimeout(2800);
+await page.screenshot({ path: "/tmp/canopy-graph.png" });
+console.log("canvas count", await page.locator("canvas").count());
+console.log("body", (await page.locator("body").innerText()).slice(0, 500).replace(/\n/g, " | "));
+await browser.close();

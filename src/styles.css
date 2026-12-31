@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Outfit", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "SF Mono", ui-monospace, monospace;
+
+  --color-void: #0c1015;
+  --color-elevated: #121821;
+  --color-panel: #171e28;
+  --color-fg: #e8eef6;
+  --color-muted: #8b97a8;
+  --color-subtle: #5c6b7a;
+  --color-line: color-mix(in oklab, #e8eef6 12%, transparent);
+  --color-line-strong: color-mix(in oklab, #e8eef6 22%, transparent);
+  --color-teal: #00f0d0;
+  --color-teal-dim: #0f7a6e;
+  --color-gold: #fbbf24;
+  --color-gold-dim: #a16207;
+  --color-titanium: #c5d0dc;
+  --color-danger: #ff6b6b;
+  --color-warn: #fb923c;
+  --color-ok: #4ade80;
+  --color-blue: #3b9eff;
+  --color-pink: #ff4d8d;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 26px;
+
+  --shadow-etched: 0 0 0 1px color-mix(in oklab, #e8eef6 10%, transparent);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  html,
+  body,
+  #app {
+    min-height: 100%;
+    background: var(--color-void);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.etched {
+  box-shadow: var(--shadow-etched);
+}
+
+.rail {
+  transition: opacity 250ms cubic-bezier(0.22, 1, 0.36, 1), transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.rail-hidden {
+  opacity: 0.18;
+  transform: translateX(0);
+}
+
+.glass {
+  background: color-mix(in oklab, var(--color-elevated) 88%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.basket-armed {
+  box-shadow: 0 0 0 1px var(--color-pink), 0 0 18px color-mix(in oklab, var(--color-pink) 40%, transparent);
+}
+
+.node-glow {
+  filter: drop-shadow(0 0 10px color-mix(in oklab, var(--color-teal) 50%, transparent));
+}

@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Canopy",
+      "hasCanvas": false,
+      "bodyTextLen": 909,
+      "bodyTextHash": "260b5013421cb3d9846a97bfd06d8956b445659aad6aa9284a9323cd4ed2eb29",
+      "bodyTextPrefix": "INSTRUMENT Canopy Dump a disk once. Fly the bags. Tag the noise.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Canopy",
+      "hasCanvas": false,
+      "bodyTextLen": 909,
+      "bodyTextHash": "260b5013421cb3d9846a97bfd06d8956b445659aad6aa9284a9323cd4ed2eb29",
+      "bodyTextPrefix": "INSTRUMENT Canopy Dump a disk once. Fly the bags. Tag the noise.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

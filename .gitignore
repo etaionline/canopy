@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+artifacts/
+.grok/
+code/backend/canopy-parse/target/
+target/
+*.log
+.env
+.env.*
+!.env.example
